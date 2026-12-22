@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "video": "V8_GLASS_HYBRID_3P5S.mp4",
+  "frames": 84,
+  "resolution": [
+    720,
+    1280
+  ],
+  "fps": 24,
+  "duration_seconds": 3.5,
+  "audio": "V6 licensed recorded effects reused; unchanged timing",
+  "all_frames_decoded": true,
+  "full_video_decoded": true,
+  "visual_scope": "V6-derived single glass panel shot; not 20-panel full video",
+  "video_bytes": 1413915
+}

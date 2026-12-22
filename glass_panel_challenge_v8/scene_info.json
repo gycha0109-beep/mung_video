@@ -1,0 +1,11 @@
+{
+  "source": "V6",
+  "original_fragments": 96,
+  "microchips": 185,
+  "normals_recalculated": 282,
+  "rigid_body_handoff_frame": 53,
+  "physically_moved_fragments": 96,
+  "frames": 84,
+  "fps": 24,
+  "limitations": "Art-directed opening and initial fracture; simulated major fragment landing, baked for deterministic rendering. Not a real impact test."
+}

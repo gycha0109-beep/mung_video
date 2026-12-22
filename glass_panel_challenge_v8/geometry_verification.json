@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "shards": 96,
+  "samples": {
+    "42": {
+      "visible": 0,
+      "below_floor_2cm": 0,
+      "lowest_z": 0.5
+    },
+    "43": {
+      "visible": 96,
+      "below_floor_2cm": 0,
+      "lowest_z": 0.5
+    },
+    "49": {
+      "visible": 96,
+      "below_floor_2cm": 0,
+      "lowest_z": 0.4901
+    },
+    "53": {
+      "visible": 96,
+      "below_floor_2cm": 0,
+      "lowest_z": 0.0043
+    },
+    "66": {
+      "visible": 96,
+      "below_floor_2cm": 0,
+      "lowest_z": -0.0054
+    },
+    "75": {
+      "visible": 96,
+      "below_floor_2cm": 0,
+      "lowest_z": 0.0001
+    },
+    "84": {
+      "visible": 96,
+      "below_floor_2cm": 0,
+      "lowest_z": 0.0006
+    }
+  }
+}
