@@ -1,0 +1,8 @@
+{
+  "frames": 288,
+  "fps": 24,
+  "domino_count": 8,
+  "domino_fallen": 8,
+  "bell_frame": 270,
+  "method": "Constrained art-directed marble trajectory; linked rotor and rocker; native rigid-body domino contacts baked to animation. Not a full free-dynamics solver."
+}

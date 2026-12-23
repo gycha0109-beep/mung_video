@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "frames": 288,
+  "fps": 24,
+  "duration_seconds": 12,
+  "resolution": [
+    540,
+    960
+  ],
+  "full_decode": true,
+  "domino_count": 8,
+  "domino_fallen": 8,
+  "audio": "Synthesized mechanical sound, timed to the visual events",
+  "limitations": "Marble and first two mechanisms are artist-directed; domino collision is simulated; not full free-dynamics physics."
+}
