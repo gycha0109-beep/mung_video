@@ -1,0 +1,11 @@
+{
+  "fps": 18,
+  "frames_per_clip": 108,
+  "duration_seconds": 6.0,
+  "scenes": [
+    "01_FIT",
+    "02_CHAIN",
+    "03_CRUSH"
+  ],
+  "note": "Art-directed animation concept samples, not physical measurements"
+}

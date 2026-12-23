@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "samples": [
+    {
+      "file": "01_FIT/01_FIT.mp4",
+      "frames": 108,
+      "duration": 6.0,
+      "resolution": [
+        480,
+        854
+      ],
+      "bytes": 401030
+    },
+    {
+      "file": "02_CHAIN/02_CHAIN.mp4",
+      "frames": 108,
+      "duration": 6.0,
+      "resolution": [
+        480,
+        854
+      ],
+      "bytes": 253343
+    },
+    {
+      "file": "03_CRUSH/03_CRUSH.mp4",
+      "frames": 108,
+      "duration": 6.0,
+      "resolution": [
+        480,
+        854
+      ],
+      "bytes": 490115
+    },
+    {
+      "file": "SAMPLES_18SEC.mp4",
+      "frames": 324,
+      "duration": 18.0,
+      "resolution": [
+        480,
+        854
+      ],
+      "bytes": 1141824
+    }
+  ],
+  "audio": "Original synthesized Foley-style sounds; not real recorded effects",
+  "note": "Six-second concept tests, not full sixty-second uploads; movements are art-directed, not measured physics."
+}
